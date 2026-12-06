@@ -16,11 +16,21 @@ HTML ve CSS ile hazırlanmış, modern bir kahve dükkânı tanıtım sitesi. Me
 
 ## 📸 Proje Önizlemesi
 
-Uzun tam sayfa görüntüler yerine, arayüzün öne çıkan bölümlerini gösteren kırpılmış ekran görüntüleri:
+Arayüzün öne çıkan bölümlerini gösteren kırpılmış ekran görüntüleri.
+
+**Homepage**
+
+![Amore Caffe ana sayfa](screenshot/homepage.png)
 
 | Menü                                         | Ürünler                                                  |
 | -------------------------------------------- | -------------------------------------------------------- |
 | ![Kahve menüsü](screenshot/menu-section.png) | ![Paket kahve ürünleri](screenshot/products-section.png) |
+
+### 🎬 Canlı Demo
+
+![Site Demo](screenshot/demo.gif)
+
+Projeyi canlı olarak incelemek için: ([https://coffeapp-jade.vercel.app](https://coffeapp-jade.vercel.app))
 
 ## 🛠️ Kullanılan Teknolojiler
 
